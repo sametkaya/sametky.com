@@ -325,3 +325,5 @@ a.contact-item:hover { border-color: var(--accent); }
 .arge-photo { margin: 0; }
 .arge-photo img { aspect-ratio: 4/3; }
 @media (max-width: 960px) { .arge-intro { grid-template-columns: 1fr; } .arge-photo { max-width: 340px; } }
+.id-area li { grid-template-columns: 14px 1fr; }
+.id-area li::before { content: "▸"; color: var(--accent); font-family: var(--mono); }

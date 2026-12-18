@@ -17,4 +17,4 @@ GitHub Pages, Netlify, Cloudflare Pages veya herhangi bir hosting. Yayından son
 Google Search Console'a `https://sametky.com/sitemap.xml` adresini ekleyin.
 
 ## Not
-Bilirkişilik reklam yasağı nedeniyle sitede "bilirkişi" ifadesi ve sicil numarası kullanılmaz. Uzmanlık alanları 18.xx kodlarıyla "Adli Bilişim ve Teknik İnceleme" bölümünde gösterilir.
+Bilirkişilik reklam yasağı nedeniyle sitede "bilirkişi" ifadesi ve sicil numarası kullanılmaz. Resmi uzmanlık alanı kodları (18.xx) ve bilirkişi kartını andıran görünümler de kullanılmaz; alanlar düz metin olarak "Adli Bilişim ve Teknik İnceleme" bölümünde yer alır.
