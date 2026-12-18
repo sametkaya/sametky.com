@@ -320,3 +320,5 @@ a.contact-item:hover { border-color: var(--accent); }
 .about-photo figcaption { padding: 10px 14px; font-size: .74rem; color: var(--muted); }
 .hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); }
 @media (max-width: 960px) { .evidence-card figcaption span:last-child { display: none; } }
+.arge-photo { margin: 0 0 32px; max-height: 420px; }
+.arge-photo img { aspect-ratio: 21/9; object-position: center 35%; }
